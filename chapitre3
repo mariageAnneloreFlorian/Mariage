@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light only"><title>Chapitre 3 / Hoofdstuk 3 - Florian &amp; Annelore</title><link rel="stylesheet" href="style.css"><style>
+
+body{
+    background:#f8f1e6;
+}
+
+.chapitre-container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.retour{
+    display:inline-block;
+    text-decoration:none;
+    margin-bottom:30px;
+    color:#6b5235;
+    font-weight:bold;
+}
+
+.hero-enquete{
+    text-align:center;
+    background:#fffaf2;
+    border:2px solid #d7c4a0;
+    border-radius:25px;
+    padding:40px;
+    margin-bottom:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.hero-enquete h1{
+    margin-bottom:10px;
+}
+
+.hero-enquete h2{
+    margin-top:0;
+    color:#7c5d37;
+}
+
+.sous-titre{
+    font-style:italic;
+    color:#666;
+    line-height:1.7;
+}
+
+.section-enquete{
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    margin-bottom:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+.section-enquete h2{
+    color:#6f5436;
+}
+
+/* ===== PHOTOS ENTIÈRES (non coupées) =====
+   style.css force les images de section à 350px de haut avec "cover",
+   ce qui coupe les photos. On annule ça ici, avec une priorité plus forte. */
+.section-enquete > img,
+.section-enquete img.photo-large{
+    display:block !important;
+    width:auto !important;
+    max-width:100% !important;
+    height:auto !important;
+    max-height:none !important;
+    object-fit:contain !important;
+    margin:20px auto !important;
+    border-radius:15px !important;
+}
+
+.section-enquete > img.palette{
+    width:100% !important;
+    max-width:min(100%, 800px) !important;
+    height:auto !important;
+}
+
+/* Sécurité : aucune image ne peut dépasser la largeur de l'écran */
+.chapitre-container img{
+    max-width:100% !important;
+}
+
+.chapitre-container{
+    box-sizing:border-box;
+    width:100%;
+    overflow-x:hidden;
+}
+
+@media (max-width:600px){
+    .chapitre-container{
+        padding:25px 12px;
+    }
+    .section-enquete{
+        padding:22px 16px;
+    }
+}
+
+/* ===== 4 PETITES PHOTOS DES PRÉPARATIFS (entières, non coupées) ===== */
+.galerie-preparatifs{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin:20px 0;
+    align-items:center;
+}
+
+.galerie-preparatifs img{
+    display:block !important;
+    width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    object-fit:contain !important;
+    margin:0 !important;
+    border-radius:12px !important;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+@media (max-width:700px){
+    .galerie-preparatifs{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+.galerie-indices{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.galerie-indices .indice{
+    background:#fffaf3;
+    padding:15px;
+    border-radius:15px;
+    border:1px solid #e1d3b8;
+}
+
+.galerie-indices .indice img{
+    display:block !important;
+    width:100% !important;
+    max-width:100% !important;
+    height:auto !important;
+    object-fit:contain !important;
+    margin:0 !important;
+    border-radius:10px !important;
+}
+
+.fin{
+    text-align:center;
+}
+
+.chapitre3{
+    background:#ede5d6;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    margin-top:25px;
+}
+
+.section-enquete hr{
+    border:none;
+    border-top:1px solid #e1d3b8;
+    margin:30px 0;
+}
+
+.section-enquete blockquote{
+    margin:20px 0;
+    padding:10px 20px;
+    border-left:4px solid #d7c4a0;
+    font-style:italic;
+    text-align:left;
+}
+
+.section-enquete .nl{
+    margin-top:0;
+}
+
+
+.photo-temoignage{max-width:660px;margin:25px auto}.photo-temoignage img{display:block;width:100%;height:auto;max-height:550px;object-fit:contain;border-radius:16px;box-shadow:0 5px 20px #59465020}.photo-temoignage figcaption{font-size:.9em;margin-top:12px;color:#796c67}.mission{background:#fffaf3;border:1px solid #e1d3b8;border-radius:18px;padding:25px;margin:25px 0;text-align:center}.mission h3{color:#795b3e;font-size:1.35em}.photo-categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left;margin:25px 0}.photo-categories>div{background:white;border-radius:12px;padding:17px;line-height:1.5;box-shadow:0 2px 8px #59465010}.photo-categories .nl{margin-top:7px}.secret{background:#f2eadb;border-left:4px solid #b89564;padding:22px;border-radius:12px;margin:24px 0;text-align:left;line-height:1.7}.secret p{margin-bottom:0}.mission .btn-chapitre{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}.note-enquete{font-size:.86em}.section-enquete p{line-height:1.75}@media(max-width:600px){.photo-categories{grid-template-columns:1fr}.mission{padding:18px 12px}.hero-enquete{padding:25px 15px}}
+</style></head><body><div class="chapitre-container">
+<a href="chapitre2.html" class="retour">← Chapitre 2 <span class="nl-inline">/ Hoofdstuk 2</span></a>
+<div class="hero-enquete"><h1>📁 Chapitre 3 <span class="nl-titre">Hoofdstuk 3</span></h1><h2>L'enquête continue… <span class="nl-titre">Het onderzoek gaat verder…</span></h2><p class="sous-titre">De nouvelles avancées, trois indices… et une mission pour vous !</p><p class="sous-titre nl">Nieuwe ontwikkelingen, drie aanwijzingen… en een opdracht voor jullie!</p></div>
+<section class="section-enquete"><h2>🌸 Le grand jour se prépare <span class="nl-titre">De grote dag komt dichterbij</span></h2><p>Les préparatifs continuent de bien avancer ! Et nous avons franchi une nouvelle étape : <strong>nos tenues de mariage sont choisies !</strong> Une mission accomplie en très bonne compagnie… mais inutile d'insister, nous ne dévoilerons pas encore le résultat. 😉</p><figure class="photo-temoignage"><img src="images/tenues-mariage.jpg" alt="Le choix de nos tenues de mariage en bonne compagnie" loading="lazy"><figcaption>Un joli moment des préparatifs… sans révéler la surprise !<span class="nl">Een mooi moment tijdens de voorbereidingen… zonder de verrassing te verklappen!</span></figcaption></figure><p>Nous nous occupons maintenant des prochains détails : <strong>la coiffure et les fleurs</strong>. Petit à petit, tout prend forme !</p><hr><div class="nl"><p>De voorbereidingen gaan goed vooruit! We hebben weer een belangrijke stap gezet: <strong>onze trouwoutfits zijn gekozen!</strong> Dat deden we in heel fijn gezelschap… maar hoe ze eruitzien, houden we nog even geheim. 😉</p><p>Ondertussen zijn we volop bezig met <strong>de kapper en de bloemen</strong>. Stap voor stap krijgt alles vorm!</p></div></section>
+<section class="section-enquete"><h2>🔎 Trois nouveaux indices <span class="nl-titre">Drie nieuwe aanwijzingen</span></h2><p>Nos enquêteurs pensaient peut-être avoir tout compris… Voici trois nouvelles pièces à ajouter au dossier. À vous de voir si elles éclaircissent le mystère ou compliquent encore l'affaire !</p><p class="nl">Dachten onze speurders dat ze alles al doorhadden? Hier zijn drie nieuwe stukken voor het dossier. Helpen ze het mysterie oplossen, of maken ze het alleen maar ingewikkelder?</p><div class="galerie-indices"><div class="indice"><img src="images/indice8.jpg" alt="Indice 8 / Aanwijzing 8" loading="lazy"></div><div class="indice"><img src="images/indice9.jpg" alt="Indice 9 / Aanwijzing 9" loading="lazy"></div><div class="indice"><img src="images/indice10.jpg" alt="Indice 10 / Aanwijzing 10" loading="lazy"></div></div></section>
+<section class="section-enquete"><h2>🎲 Cette fois, nous avons besoin de vous ! <span class="nl-titre">Deze keer hebben we jullie hulp nodig!</span></h2><p>Nous préparons quelques petits jeux pour le mariage… et pour que ça fonctionne, il nous faut votre complicité ! Deux petites missions vous attendent.</p><p class="nl">We bereiden enkele leuke spelletjes voor tijdens het trouwweekend… en daarvoor hebben we jullie hulp nodig! Er wachten jullie twee kleine opdrachten.</p><div class="mission"><h3>📝 Mission 1 : quelques questions <span class="nl">Opdracht 1: enkele vragen</span></h3><p>Prenez quelques minutes pour répondre à notre questionnaire Google Forms. Vos réponses nous aideront à préparer les jeux !</p><p class="nl">Neem een paar minuutjes de tijd om onze Google Forms-vragenlijst in te vullen. Jullie antwoorden helpen ons om de spelletjes voor te bereiden!</p><a class="btn-chapitre" href="REMPLACER_PAR_LIEN_GOOGLE_FORMS" target="_blank" rel="noopener noreferrer">Répondre au questionnaire / Vul de vragenlijst in ↗</a><p class="note-enquete">📌 Remplacez le lien de ce bouton par celui de votre Google Forms.<span class="nl">Vervang de link van deze knop door die van jullie Google Forms.</span></p></div>
+<div class="mission"><h3>📸 Mission 2 : fouillez vos albums ! <span class="nl">Opdracht 2: duik in jullie fotoalbums!</span></h3><p>Envoyez-nous par e-mail <strong>un maximum de photos</strong> parmi les catégories suivantes. Pas besoin d'avoir une photo pour chaque catégorie : envoyez tout ce que vous trouvez !</p><p class="nl">Stuur ons per e-mail <strong>zoveel mogelijk foto's</strong> uit de volgende categorieën. Je hoeft niet van elke categorie een foto te hebben: stuur gerust alles wat je vindt!</p><div class="photo-categories"><div>👶 <strong>Vous, bébé</strong><span class="nl">Jij als baby</span></div><div>🐾 <strong>Votre animal de compagnie quand il était jeune</strong><span class="nl">Je huisdier toen het nog jong was</span></div><div>😂 <strong>Une photo drôle de vous, plus jeune</strong><span class="nl">Een grappige foto van jezelf toen je jonger was</span></div><div>🧒 <strong>Des photos de vous, plus jeune</strong><span class="nl">Foto's van jezelf toen je jonger was</span></div><div>🕰️ <strong>Vous avec Florian ou Annelore, il y a quelques années</strong><span class="nl">Jij met Florian of Annelore, enkele jaren geleden</span></div><div>💛 <strong>Vous avec Florian ou Annelore, sur une photo récente</strong><span class="nl">Jij met Florian of Annelore, op een recente foto</span></div></div><div class="secret"><strong>🤫 Le secret d'un bon jeu :</strong><p>Choisissez autant que possible des photos <strong>que les autres invités n'ont jamais vues, ou connaissent très peu</strong> ! Le but, c'est qu'il soit difficile de reconnaître les personnes sur les photos. Alors, les vieilles pépites oubliées au fond d'un album sont les bienvenues !</p><hr><strong>🤫 Het geheim van een goed spel:</strong><p>Kies liefst foto's <strong>die de andere gasten nog nooit of bijna nooit gezien hebben</strong>! Zo wordt het extra moeilijk om te raden wie er op de foto staat. Die vergeten pareltjes uit oude fotoalbums zijn dus meer dan welkom!</p></div><a class="btn-chapitre" href="mailto:REMPLACER_PAR_VOTRE_EMAIL?subject=Photos%20pour%20les%20jeux%20du%20mariage">Envoyer mes photos / Mijn foto's opsturen ✉</a><p class="note-enquete">📌 Remplacez l'adresse e-mail dans ce bouton par celle à utiliser pour recevoir les photos.<span class="nl">Vervang het e-mailadres in deze knop door het adres waarop jullie de foto's willen ontvangen.</span></p></div></section>
+<section class="section-enquete fin"><h2>🌼 À suivre… <span class="nl-titre">Wordt vervolgd…</span></h2><p>Merci d'avance pour votre aide et pour toutes les photos que vous allez dénicher. Nous avons hâte de découvrir vos archives… et de voir qui reconnaîtra qui ! 😉</p><p class="nl">Alvast bedankt voor jullie hulp en voor alle foto's die jullie gaan opdiepen. We zijn benieuwd naar jullie fotoarchieven… en vooral naar wie straks wie zal herkennen! 😉</p><p><strong>Florian &amp; Annelore 💛</strong></p></section></div></body></html>
